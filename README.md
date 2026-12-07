@@ -7,8 +7,6 @@ Everything you see is made by code. There are no images, textures or drawing
 apps behind it. Every frame is about 32,000 brush strokes, and each one is
 placed, coloured and turned by the program.
 
-![Starry Seasons preview](assets/preview.gif)
-
 Watch the full year, with the code running beside it:
 
 
