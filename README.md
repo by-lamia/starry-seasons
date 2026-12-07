@@ -9,6 +9,15 @@ placed, coloured and turned by the program.
 
 ![Starry Seasons preview](assets/preview.gif)
 
+Watch the full year, with the code running beside it:
+
+
+https://github.com/user-attachments/assets/8cbeb209-5637-4767-ad42-e9f9e527ee93
+
+
+
+
+
 ## Why I made this
 
 I love painting in my free time, and one of my favourite artists is Vincent van
