@@ -144,15 +144,6 @@ python starry_seasons_by_lamia.py --still 23              # save one picture at 
 python starry_seasons_by_lamia.py --out short.mp4 --seconds 10   # a shorter video
 ```
 
-## Make it your own
-
-Open `starry_seasons_by_lamia.py` and try changing:
-
-- `PAINT`: the colours of every part of the painting, in every season
-- `YEAR_SECONDS`: how many seconds one full year takes
-- `SWIRLS`: where the sky swirls, how big they are and how strongly they turn
-- `build_scene()`: move the cypress, the road or the village
-
 ## Built with
 
 Python, NumPy, OpenCV and Pillow.
